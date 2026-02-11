@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Santiago Torres",
+    "commit": {
+      "date": "2026-02-11T01:34:51.000Z",
+      "message": "tarea terminada",
+      "url": "https://github.com/SantiagoTorres020/empezandoJavascript/commit/HEAD"
+    },
+    "stats": {
+      "total": 6140,
+      "additions": 2854,
+      "deletions": 3286,
+      "date": "2026-02-11"
+    },
+    "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]

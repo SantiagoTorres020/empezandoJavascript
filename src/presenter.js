@@ -1,15 +1,25 @@
-import sumar from "./sumador";
+import sumar from "./sumador.js";
+import multiplicar from "./multiplicador.js";
 
 const first = document.querySelector("#primer-numero");
 const second = document.querySelector("#segundo-numero");
-const form = document.querySelector("#sumar-form");
-const div = document.querySelector("#resultado-div");
+const resultado = document.querySelector("#resultado-div");
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
+const sumarBtn = document.querySelector("#sumar-button");
+const multiplicarBtn = document.querySelector("#multiplicar-button");
 
-  const firstNumber = Number.parseInt(first.value);
-  const secondNumber = Number.parseInt(second.value);
+console.log("presenter.js cargado");
 
-  div.innerHTML = "<p>" + sumar(firstNumber, secondNumber) + "</p>";
+sumarBtn.addEventListener("click", () => {
+  const a = Number(first.value);
+  const b = Number(second.value);
+
+  resultado.innerHTML = "<p>" + sumar(a, b) + "</p>";
+});
+
+multiplicarBtn.addEventListener("click", () => {
+  const a = Number(second.value);
+  const b = Number(first.value);
+
+  resultado.innerHTML = "<p>" + multiplicar(a, b) + "</p>";
 });
